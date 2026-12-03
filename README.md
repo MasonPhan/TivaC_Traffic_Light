@@ -6,7 +6,8 @@ This also showed real time synchronization by designing a finite state machine c
 
 The finite state machine uses 9 different states goS,waitS,goW,waitW,ped4,ped5,ped6,ped7,ped8.
 In the Traffic Light & Pedestrian Controller, the SysTick timer provides repeatable 10 ms time ticks so each Moore FSM state stays active.
-SysTick is a built-in 24-bit down-counting timer inside ARM Cortex-M cores that decrements once per clock tick until reaching zero, sets its COUNT status flag, and automatically reloads from the reload register.
+SysTick is a built-in 24-bit down-counting timer inside ARM Cortex-M cores that decrements once per clock tick until reaching zero, sets its COUNT status flag, 
+and automatically reloads from the reload register.
 
 
 This project consist of an intersection with traffic lights and a crosswalk.
