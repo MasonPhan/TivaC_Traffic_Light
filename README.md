@@ -1,4 +1,5 @@
 TivaC Traffic Light Controller
+
 Demo: https://youtu.be/5MOh0iEnEak
 
 This project was a college assignment using a TivaC microcontroller to design a small scale traffic light system.
